@@ -1,9 +1,6 @@
-# genetic-algo
-
-Genetic algorithm optimizer. Zero-dependency, single-file Python CLI.
-
+# genetic_alg
+Single-file Python CLI tool. Zero dependencies, Python 3.8+.
 ## Usage
-
 ```bash
-python3 genetic_alg.py --help
+python3 genetic_alg.py --test
 ```
